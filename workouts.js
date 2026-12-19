@@ -3,7 +3,7 @@
 const E = (name, sets, reps, rir, rest, note = '') => ({ name, sets, reps, rir, rest, note });
 
 const WORKOUTS = {
-  mon: { label: 'Mon', title: 'Front A', sub: 'Heavy quads, incline chest, shoulders', items: [
+  mon: { label: 'Monday', sub: 'Heavy quads, incline chest, shoulders', items: [
     E('Hack squat (deep)', 3, '6-10', '1-2', 165),
     E('Incline DB press, 30°', 3, '6-10', '1-2', 150, 'Right side sets the reps, left matches'),
     E('Seated DB or machine shoulder press', 3, '8-12', '1-2', 120),
@@ -14,7 +14,7 @@ const WORKOUTS = {
       E('Cable lateral raise', 3, '12-20', '0-1', 0),
       E('Standing calf raise', 2, '8-12', '0-1', 0, 'Pause 2 s at bottom')] },
   ]},
-  tue: { label: 'Tue', title: 'Back A', sub: 'Heavy hinge, hip thrust, lats, rear delts', items: [
+  tue: { label: 'Tuesday', sub: 'Heavy hinge, hip thrust, lats, rear delts', items: [
     E('Romanian deadlift', 3, '6-10', '2', 180),
     E('Lat pulldown', 3, '6-10', '1-2', 120, 'Full stretch at top'),
     E('Chest-supported row', 3, '8-12', '1-2', 120),
@@ -24,7 +24,7 @@ const WORKOUTS = {
       E('Reverse cable fly', 3, '12-20', '0-1', 0, 'Elbows wide, thumbs down, no shrug')] },
     E('Hanging leg raise', 2, '10-15', '1', 90, 'Curl the pelvis up, no swinging'),
   ]},
-  thu: { label: 'Thu', title: 'Front B', sub: 'Flat press, leg press, pec deck, laterals', items: [
+  thu: { label: 'Thursday', sub: 'Flat press, leg press, pec deck, laterals', items: [
     E('Flat DB press, elbows tucked', 3, '6-10', '1-2', 150, 'Right side sets the reps, left matches'),
     E('Leg press, deep', 3, '8-12', '1-2', 150, 'Feet high and wide for glutes'),
     E('Seated machine shoulder press', 2, '8-12', '1-2', 120),
@@ -36,7 +36,7 @@ const WORKOUTS = {
       E('Calf raise', 2, '10-15', '0-1', 0)] },
     E('Pallof press', 2, '10-12 per side', '1', 60, 'Anti-rotation, no weighted side bends'),
   ]},
-  fri: { label: 'Fri', title: 'Back B', sub: 'Curls, pull-ups, glute back extension, rear delts', items: [
+  fri: { label: 'Friday', sub: 'Curls, pull-ups, glute back extension, rear delts', items: [
     E('Seated leg curl', 3, '8-12', '0-1', 120),
     E('Pull-up or chin-up', 3, '6-10', '1-2', 150, 'Or wide-grip pulldown'),
     E('Seated cable row', 3, '8-12', '1-2', 120),
@@ -48,7 +48,7 @@ const WORKOUTS = {
       E('Reverse pec deck', 3, '12-20', '0-1', 0),
       E('Cable lateral raise', 2, '15-25', '0-1', 0)] },
   ]},
-  sat: { label: 'Sat', title: 'Shoulders, upper chest, rear delts, core', sub: 'No legs', items: [
+  sat: { label: 'Saturday', sub: 'Shoulders, upper chest, rear delts, core', items: [
     E('Incline Smith or machine press, 30°', 3, '8-12', '1-2', 150, 'Same bench angle as Monday'),
     E('Cable lateral raise', 4, '12-20', '0-1', 90, 'Start from the stretch'),
     { ss: [

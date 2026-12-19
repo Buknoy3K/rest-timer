@@ -1,5 +1,5 @@
-const CACHE = 'rest-timer-v2';
-const FILES = ['./', 'index.html', 'style.css', 'app.js', 'flow.js', 'workouts.js', 'manifest.json', 'icon-192.png', 'icon-512.png'];
+const CACHE = 'rest-timer-v3';
+const FILES = ['./', 'index.html', 'style.css', 'app.js', 'flow.js', 'store.js', 'workouts.js', 'manifest.json', 'icon-192.png', 'icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
